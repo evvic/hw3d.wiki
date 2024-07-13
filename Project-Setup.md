@@ -24,3 +24,31 @@ Then create the first file by right-clicking the "Source Files" directory in the
 
 ![image](https://github.com/user-attachments/assets/9e7a62a4-6582-489e-830c-71b10ec87257)
 - Make sure the release version has `NDEBUG` in its list of preprocessor switches
+
+[Code Generation]
+[Release]
+
+![image](https://github.com/user-attachments/assets/bc6ec118-585a-4bb9-8ccb-11cd5fd31d82)
+
+
+[Debug]
+
+![image](https://github.com/user-attachments/assets/4f7744be-34be-45fe-a980-462abb83e49a)
+
+- Statically link to runtime library so passing the executable to another frame they don't have to install Microsoft C++ Runtime
+
+[All Configurations]
+
+![image](https://github.com/user-attachments/assets/6a62e071-f3e3-47fe-a77e-1d00213bd1c2)
+- Floating Point Model as Fast
+
+[Language]
+
+![image](https://github.com/user-attachments/assets/2934baf2-98ef-49b6-9f40-ef121a6ff73c)
+
+
+## Linker
+[System]
+
+![image](https://github.com/user-attachments/assets/724c5e76-82f8-44f9-a798-6cab41884d64)
+- Make Subsystem Windows because program is making a window
