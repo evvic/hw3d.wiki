@@ -10,7 +10,7 @@ Then create the first file by right-clicking the "Source Files" directory in the
 - Then change the configuration to "All Configurations"
 
 ![image](https://github.com/user-attachments/assets/755ce1c8-83d1-405a-aeec-2aba1efeae05)
-- Change the character set from Unicode to Multi-Byte to remove issues with
+- Change the character set from Unicode to Multi-Byte [to remove issues](https://stackoverflow.com/questions/21834833/argument-of-type-const-char-is-incompatible-with-parameter-of-type-lpcwstr) with
 `const char* is incompatible with lpcwstr`
 
 ## C++ Configurations
