@@ -9,6 +9,10 @@ Then create the first file by right-clicking the "Source Files" directory in the
 - Right-click on the Project in the Solution Explorer and select "properties" to open this Properties window
 - Then change the configuration to "All Configurations"
 
+![image](https://github.com/user-attachments/assets/755ce1c8-83d1-405a-aeec-2aba1efeae05)
+- Change the character set from Unicode to Multi-Byte to remove issues with
+`const char* is incompatible with lpcwstr`
+
 ## C++ Configurations
 [General]
 
